@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post a Job | AXOS</title><link rel="stylesheet" href="assets/css/style.css">
+<script type="module" src="assets/js/post-job.js"></script></head>
+<body><main class="auth-card"><a class="brand" href="index.html">AXOS<span>.</span></a>
+<h1>Post a job</h1><p>Reach people who are ready for their next opportunity.</p>
+<form id="job-form">
+<label for="title">Job title</label><input id="title" name="title" required maxlength="160">
+<label for="description">Job description</label><textarea id="description" name="description" rows="7" required maxlength="15000"></textarea>
+<label for="location">Location</label><input id="location" name="location" placeholder="Remote, Ibadan, Nigeria">
+<label for="employment-type">Employment type</label><select id="employment-type" name="employmentType">
+<option value="Full-time">Full-time</option><option value="Part-time">Part-time</option><option value="Contract">Contract</option><option value="Internship">Internship</option><option value="Temporary">Temporary</option></select>
+<label for="salary-min">Minimum salary (optional)</label><input id="salary-min" name="salaryMin" type="number" min="0" step="any">
+<label for="salary-max">Maximum salary (optional)</label><input id="salary-max" name="salaryMax" type="number" min="0" step="any">
+<button type="submit">Publish job</button><p id="job-message" role="status" aria-live="polite"></p>
+</form><p><a href="dashboard.html">Dashboard</a></p></main></body></html>

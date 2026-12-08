@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Console | AXOS</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/admin.js"></script>
+</head>
+<body>
+  <main class="auth-card wide">
+    <a class="brand" href="index.html">AXOS<span>.</span></a>
+    <h1>Admin console</h1>
+    <p>Review listings and manage accounts. Actions are restricted to designated administrators.</p>
+    <nav class="nav-links"><a href="dashboard.html">Back to dashboard</a></nav>
+    <section>
+      <h2>Job listings</h2>
+      <label for="job-filter">Filter jobs</label>
+      <select id="job-filter"><option value="all">All jobs</option><option value="open">Open</option><option value="closed">Closed</option></select>
+      <p id="admin-jobs-message" role="status" aria-live="polite"></p>
+      <div id="admin-jobs-list"></div>
+    </section>
+    <section>
+      <h2>User accounts</h2>
+      <p class="muted">Search by exact email address. Email addresses are retrieved through the secure admin Edge Function, never from browser access to the auth admin API.</p>
+      <form id="user-search-form">
+        <label for="user-email">User email</label>
+        <input id="user-email" type="email" required placeholder="person@example.com">
+        <button type="submit">Find account</button>
+      </form>
+      <p id="admin-users-message" role="status" aria-live="polite"></p>
+      <div id="admin-user-result"></div>
+    </section>
+  </main>
+</body>
+</html>
